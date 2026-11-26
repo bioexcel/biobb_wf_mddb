@@ -1,0 +1,6 @@
+# Ignore everything generated when running the notebooks (logs, results,
+# trajectories, sandboxes, checkpoints, ...) and only track notebooks and code.
+*
+!.gitignore
+!*.ipynb
+!*.py
