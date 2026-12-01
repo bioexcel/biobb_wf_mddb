@@ -1,0 +1,22 @@
+name: biobb_wf_mddb
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python=3.11
+  # MDDB workflow, wrapped by biobb_mddb
+  - bioconda::mddb_workflow==0.1.15
+  - biobb_common==5.4.0
+  # Download of the simulations from MDDB
+  - biobb_io==5.4.0
+  # Notebook libraries
+  - notebook
+  - plotly
+  - molviewspec>=1.8
+  - mdanalysis
+  - git
+  - pip
+  - pip:
+      # biobb_mddb is not released in conda yet
+      - git+https://github.com/bioexcel/biobb_mddb.git@master
