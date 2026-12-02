@@ -1,7 +1,5 @@
 # MDDB tutorials using BioExcel Building Blocks (biobb)
 
-***
-
 These tutorials aim to illustrate how to **process and analyse Molecular Dynamics (MD) trajectories** step by step, using the **MDDB tools** wrapped in the **BioExcel Building Blocks library (biobb)**.
 
 ***
