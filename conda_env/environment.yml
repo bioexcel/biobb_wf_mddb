@@ -12,7 +12,7 @@ dependencies:
   # Download of the simulations from MDDB
   - biobb_io==5.4.0
   # Notebook libraries
-  - notebook
+  - jupyter
   - plotly
   - molviewspec>=1.8
   - mdanalysis
