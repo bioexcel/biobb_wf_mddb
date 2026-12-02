@@ -1,0 +1,2 @@
+# libGL is needed by VMD (used by mddb_workflow) and is missing in the Binder base image
+libgl1

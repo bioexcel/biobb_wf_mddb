@@ -4,10 +4,10 @@ channels:
   - bioconda
   - nodefaults
 dependencies:
-  - python=3.11
-  # ambertools 26 ships a dangling bin/amber.conda symlink that crashes
-  # `mamba clean` (run by repo2docker); see conda-forge/ambertools-feedstock#193
-  - ambertools<26
+  # Without a python pin repo2docker uses python 3.10, too old for biobb_common 5.4.0
+  - python=3.13
+  # Older ambertools crash with python 3.13 (double free in pytraj)
+  - ambertools>=26
   # MDDB workflow, wrapped by biobb_mddb
   - bioconda::mddb_workflow==0.1.15
   - biobb_common==5.4.0
