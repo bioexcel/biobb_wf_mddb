@@ -1,0 +1,5 @@
+#!/bin/bash
+# mybinder.org servers see all the CPUs of the node (e.g. 24) but have only 2 GB of memory.
+# Some analyses of the MDDB workflow start one process per available CPU (~400 MB each) and
+# run out of memory, so the server is pinned to 2 CPUs (the workflow counts them by affinity).
+exec taskset -c 0,1 "$@"
