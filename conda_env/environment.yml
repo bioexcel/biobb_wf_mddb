@@ -6,6 +6,8 @@ channels:
 dependencies:
   # Older ambertools crash with python 3.13 (double free in pytraj)
   - ambertools>=26
+  # MDDB workflow building blocks
+  - biobb_mddb==5.4.1
   # MDDB workflow, wrapped by biobb_mddb
   - bioconda::mddb_workflow==0.1.15
   - biobb_common==5.4.0
@@ -16,8 +18,3 @@ dependencies:
   - plotly
   - molviewspec>=1.8
   - mdanalysis
-  - git
-  - pip
-  - pip:
-      # biobb_mddb is not released in conda yet
-      - git+https://github.com/bioexcel/biobb_mddb.git@master
