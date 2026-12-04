@@ -56,7 +56,7 @@ if 'google.colab' in sys.modules:
   !bash Miniforge3-26.1.0-0-Linux-x86_64.sh -b -p /usr/local/miniforge
   pyver = "%d.%d" % sys.version_info[:2]  # Colab's Python, read when the cell runs
   !/usr/local/miniforge/condabin/mamba create -f biobb_wf_mddb/conda_env/environment.yml python={pyver} -y
-  %env PATH=/usr/local/bin:/opt/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/tools/node/bin:/tools/google-cloud-sdk/bin:/usr/local/miniforge/envs/biobb_wf_mddb/bin
+  %env PATH=/usr/local/bin:/opt/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/tools/node/bin:/tools/google-cloud-sdk/bin:/usr/local/miniforge/envs/biobb_wf_mddb/bin/gromacs_mddb:/usr/local/miniforge/envs/biobb_wf_mddb/bin
   _ = (sys.path.append(f"/usr/local/miniforge/envs/biobb_wf_mddb/lib/python{pyver}/site-packages/"))
   os.chdir('/content/biobb_wf_mddb/biobb_wf_mddb/notebooks/membrane')
 ```
